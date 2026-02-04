@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+body {
+    font-family: "Outfit", sans-serif;
+}
+
+@reference "tailwindcss";
+
+.swiper-button-next,
+.swiper-button-prev {
+    @apply px-4 py-2 ring-1 ring-amber-500 hover:bg-amber-500 rounded-full bg-white text-black text-lg;
+}

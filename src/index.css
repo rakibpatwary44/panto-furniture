@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme {
+
+    --color-primary: #E58411;
+    --color-secondary: #1E1E1E;
+    --color-bermuda: #78dcca;
+}
+
